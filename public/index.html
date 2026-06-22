@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Realtime Chat</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="card chat-card">
+    <div class="chat-header">
+      <span id="welcome-text">Chat</span>
+      <button class="logout-btn" id="logout-btn">Log out</button>
+    </div>
+
+    <div id="messages"></div>
+
+    <form id="message-form" class="chat-input-row">
+      <input type="text" id="message-input" placeholder="Type a message..." maxlength="1000" required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/chat.js"></script>
+</body>
+</html>

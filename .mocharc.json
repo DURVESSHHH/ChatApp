@@ -1,0 +1,7 @@
+{
+  "require": [],
+  "file": ["test/setup.js"],
+  "spec": ["test/**/*.test.js"],
+  "timeout": 10000,
+  "exit": true
+}

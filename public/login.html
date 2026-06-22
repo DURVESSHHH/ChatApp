@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Realtime Chat</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 id="form-title">Log in</h1>
+    <div class="error-text" id="error-text"></div>
+    <form id="auth-form">
+      <input type="text" id="username" placeholder="Username" minlength="3" maxlength="20" required />
+      <input type="password" id="password" placeholder="Password" minlength="6" required />
+      <button type="submit" id="submit-btn">Log in</button>
+    </form>
+    <div class="toggle-link" id="toggle-link">Don't have an account? Register</div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
